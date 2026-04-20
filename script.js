@@ -71,9 +71,9 @@ function mulai() {
 // =====================
 function updateJenisTumbukan() {
   let teks = "";
-  if (e === 1) teks = "Lentur Sempurna";
-  else if (e === 0) teks = "Tidak Lentur";
-  else teks = "Lentur Sebagian";
+  if (e === 1) teks = "Lenting Sempurna";
+  else if (e === 0) teks = "Tidak Lenting Sama Sekali";
+  else teks = "Lenting Sebagian";
 
   document.getElementById("jenisTumbukan").innerHTML =
     "Jenis: <b>" + teks + "</b>";
@@ -154,7 +154,7 @@ function drawWatermark() {
   ctx.save();
   ctx.globalAlpha = 0.15;
   ctx.fillStyle = "black";
-  ctx.font = "20px Arial";
+  ctx.font = "10px Arial";
 
   ctx.translate(canvas.width/2, canvas.height/2);
   ctx.rotate(0);
